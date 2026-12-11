@@ -52,6 +52,15 @@ Demo login: `demo@orbita.store` / `demo1234`
 | :-: | :-: | :-: |
 | <img src="images/gifs/1-tour.gif" width="260" alt="Store tour"> | <img src="images/gifs/2-marketplace.gif" width="260" alt="Seller shop and Q&A"> | <img src="images/gifs/3-dark-rtl.gif" width="260" alt="Dark mode and Arabic RTL"> |
 
+## Videos
+
+| | |
+|---|---|
+| ▶ **Full demo** | https://youtu.be/mDXyQH5D_Mk |
+| 📱 Short – 60+ pages in 30 seconds | https://youtube.com/shorts/qWeetD8ST2s |
+| 📱 Short – Seller shops, Q&A and wallet | https://youtube.com/shorts/XsqfCkdsf5g |
+| 📱 Short – Dark mode + Arabic RTL | https://youtube.com/shorts/ETtsfSkIOUQ |
+
 ## Screenshots
 
 <img src="images/screens/01-home.jpg" alt="Home pages" width="100%">
